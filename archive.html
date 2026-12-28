@@ -10,8 +10,14 @@
 <link rel="stylesheet" href="/css/stylevariables.css">
 <link rel="stylesheet" href="/css/fonts.css">
 <link rel="stylesheet" href="/css/gallery.css">
+<link rel="stylesheet" href="/css/tags.css">
     <script src="js/layout.js" defer></script>
     <script src="/js/secretmode.js" defer></script>
+    <script src="/js/songs.js" defer></script>
+    <script src="/js/tags.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/gh/Raghav-Uppala/Tag.js@main/tag.min.js"></script>
+
+    
 </head>
 
 
@@ -23,32 +29,216 @@
 <!-- MAIN BODY CONTENT -->
 <div class="body">
 	<h2><center>Archival Material</center></h2>
-    <h3><em>incredibly mocked up right now</em></h3>
-    <p>a musicial performance bibliography!
           <div class="robotspeak spinetext">
             WR_002: hello world
           </div> 
 
-        <p>picture links to all the spg shows that are publically available with tags showcasing what they are. 
-            truly a masterpiece of javascript. also runthroughs of the classic comedic bits (mack the knife, rock em sock em, walter workers wrench, walter workers remote, beat the spine, etc)
-    
+          <b><p>Click the show's title to see more about each show!</b> In turn, within each popup, you can click on the bits or shows to learn more information.</p>
+<p><em>Type in the input box below to filter list, including by year (🗓), performer, comedic bits (✮), song (♫), or location (📍)!</em></p>
+
+<div id="input"></div>
+</p>
+
+  <div class="filter-group">
+    <label for="sort-select"><strong>Sort By</strong></label>
+    <select id="sort-select" name="sort">
+        <option value="oldest" selected>Oldest First (Year)</option>
+        <option value="newest">Newest First (Year)</option>
+        <option value="title">Title (A–Z)</option>
+    </select>
 </div>
+
+<br>
+<hr>
+<br>
+
+
+
+<div class="show" 
+     data-character="rabbit, spine, hatchworth, upgrade, jon, zero" 
+     data-humans="chelsea, camille, gabi, matt"
+     data-location="The Escondido Center for the Performing Arts" 
+     data-year="2018" 
+     data-date="2018-01-27"
+     data-bits="diamonds, Pizza Delivery, love, Sibling Handshake, ww"
+     data-songs="Steam Powered Giraffe, I’ll Rust With You, Fancy Shoes, Lyin Awake, Honeybee, Diamonds, Ju Ju Magic, Make Believe, Me & My Baby (Saturday Nights), Hold Me, Clockwork Vaudeville, Brass Goggles">
+         <h4>10 Year Anniversary Show</h4>
+         <h5><em>"All the bots are back!"</em></h5>
+
+<div class="show-details" hidden>
+<p><strong>Archive Notes:</strong> <a href="https://www.spgiraffestore.com/products/steam-powered-giraffe-10-year-anniversary-show-digital-concert-ticket-2018">Recorded professionally and up on the site!</a>
+     During their 112th anniversary, the robots of Steam Powered Giraffe and their human friends attempt to throw a party and meet up with old members. It goes about as well as you might expect.</p> 
+<p><strong>Trivia:</strong> The robots of SPG are 102 years older than the band-- so their birthday is January 22, 1896, to coincide with the band's founding on January 22, 2008.</p>
+    </div>
+
+</div>
+
+<div class="show" 
+     data-character="rabbit, spine, zero" 
+     data-humans="chelsea, camille, gabi, lacey, davey"
+     data-location="Seattle, WA" 
+     data-year="2025" 
+     data-date="2025-07-05"
+     data-bits="wildwest, hat, zeroshutdown, wwremote, umbrella"
+     data-songs="The Suspender Man, Shattered Stars, The Steam Rises, Honeybee, Triumphant, Automatonic Electronic Harmonics, Intertwined, Pink Pony Club, Dancing In Our Graves, Hot on the Trail, Lyin Awake, Fire Fire, Brass Goggles">
+         <h4>Seattle, July 2025</h4>
+<div class="show-details" hidden>
+<p><strong>Archive Notes:</strong> There was a part when Zer0 broke down that Rabbit was like “These fingies ain’t just for fingering!” before she realized what that sounded like. A few seconds later she asked Spine “What’s the first rule of improv I told you?” And Spine said “Don’t say fingering.” 
+
+    </div>
+
+</div>
+
+
+
+
+
+<div class="show" 
+     data-character="spine, rabbit, zero" 
+     data-humans="chelsea, camille, gabi, lacey, astrud"
+     data-location="City Winery, Boston" 
+     data-year="2026" 
+     data-date="2026-05-03"
+     data-songs="Clockwork Vaudeville, Honeybee, Intertwined, Lyin Awake, Shattered Stars, Life of Un-Delightment, Triumphant, Brass Goggles, Diamonds,  Me & My Baby (Saturday Nights), Hot on the Trail">
+    <h4>Boston, May 2026</h4>
+
+      <div class="show-details" hidden>
+        <p><strong>Archive Notes:</strong>I (site builder Abbey) was there! Zero made several Will Smith jokes. All of the robots had a running bit about the SPIRIT OF MASSACHUSETTS and lobster rolls being expensive. 
+            Patrick Duffy was very nice to me. Gabi Gonzalez gave me a set list. 
+    </div>
+</div>
+
+<div class="show" 
+     data-character="spine, zero, toast" 
+     data-humans="chelsea, camille, gabi, lacey, astrud"
+     data-location="City Winery, Boston" 
+     data-year="2026" 
+     data-date="2026-09-30"
+     data-songs="Clockwork Vaudeville, Intertwined, Lyin Awake, Shattered Stars, Life of Un-Delightment, Triumphant, Diamonds, Me & My Baby (Saturday Nights), Pink Pony Club, Behind the Mask, Hot on the Trail, Fire Fire"
+     data-bits="ww, wwremote, diamonds, zeroshutdown">
+
+    <h4>Boston, September 2026</h4>
+
+      <div class="show-details" hidden>
+        <p><strong>Archive Notes:</strong> Toast's first show! 
+    </div>
+</div>
+
+
+
+
+<div class="show" 
+     data-character="spine, rabbit, jon" 
+     data-humans="sam"
+     data-location="San Diego Zoo" 
+     data-year="2012" 
+     data-date="2012-??-??"
+     data-songs="Juju Magic, Rex Marksley, Brass Goggles, Make Believe">
+    <h4>Final Zoo Show, Summer 2012</h4>
+
+      <div class="show-details" hidden>
+        <p><strong>Archive Notes:</strong> Recorded in part by TrekkieBeth <a href="https://www.youtube.com/watch?v=fX39h_KQxzY">here</a>. Someone gave Rabbit a toaster. Jon almost ate shit. Everyone bothers Sam.
+    </div>
+</div>
+
+
+<div class="show" 
+     data-character="spine, rabbit, jon, upgrade" 
+     data-location="Balboa Park" 
+     data-year="2009" 
+     data-date="2009-08-16"
+     data-songs="Moanin' For You, Never Gonna Give You Up, Clockwork Vaudeville"
+     data-bits="girl, strawb">
+    <h4>Balboa Park, August 2009</h4>
+     <div class="show-details" hidden>
+        <p><strong>Archive Notes:</strong> Early street performance at Balboa Park, recorded by blue aura, located <a href="https://www.youtube.com/watch?v=ZSWtjTbf9Fo">here</a>. 
+            Includes an Upgrade shutdown bit. The robots also make a running joke ("I thought we were The Jon and Steam Powered Giraffe!" "I thought we were Rabbit and the useless paperweights!"). Upgrade hugs an audience member and tries to hug Jon, and then Jon screams real loud.
+            Rabbit fixes Upgrade (good sister moment). They don't know what song to play, and Jon wants to talk about spaghetti. 
+             Jon takes a bit to get his mandolin, presumably to go into "Clockwork Vaudeville", which is why the song is listed despite note being recorded. 
+    </div>
+</div>
+
+<div id="pagination-controls" class="pagination-controls"></div>
+
+</div>
+
+
+
 <!-- RIGHT SIDEBAR -->
 <div class="rightSide">
-	<div class="box">
-	<div class="boxtop"><h4>filter section</h4></div>
-	<p>allow for filter by character, date/year, location, songs performed, etc. just a really robust system to make it as easy to locate as possible.
-        <p>this is definitely super ambitious but, y'know, not like i have three jobs right now or anything.</p>
-    <br><br><br><br><br><br>
-	</div>
-	
+    <div class="box">
+        <div class="boxtop"><h4>Filter Shows</h4></div>
 
+        <form id="ao3-filters">
+    <!-- ROBOTIC CHARACTERS -->
+    <details open class="filter-group">
+        <summary>Robotic Characters</summary>
+        <div class="filter-options" data-filter-type="character"></div>
+    </details>
+
+    <!-- HUMAN CHARACTERS -->
+    <details class="filter-group">
+        <summary>Human Characters</summary>
+        <div class="filter-options" data-filter-type="humans"></div>
+    </details>
+
+    <!-- YEARS -->
+    <details class="filter-group">
+        <summary>Year</summary>
+        <div class="filter-options" data-filter-type="year"></div>
+    </details>
+
+    <!-- LOCATIONS -->
+    <details class="filter-group">
+        <summary>Location</summary>
+        <div class="filter-options" data-filter-type="location"></div>
+    </details>
+
+    <!-- SONGS -->
+    <details class="filter-group">
+        <summary>Songs</summary>
+        <div class="filter-options" data-filter-type="songs"></div>
+    </details>
+
+    <!-- COMEDIC BITS -->
+    <details class="filter-group">
+        <summary>Comedic Bits</summary>
+        <div class="filter-options" data-filter-type="bits"></div>
+    </details>
+
+    <div class="filter-actions">
+        <button type="submit">Sort and Filter</button>
+        <button type="reset" id="clear-filters">Clear</button>
+    </div>
+</form>
+    </div>
 </div>
 
 <!-- FOOTER -->
 <div class="footer"><p>original HTML template by birdrobot.party, edited and rebuilt by abbey!</p></div>
 </section>
 
-<!-- End of webpage content -->
+
+<dialog id="show-modal" class="show-modal">
+    <div class="modal-content">
+        <button type="button" id="close-modal" class="close-modal" aria-label="Close">&times;</button>
+        <h3 id="modal-title"></h3>
+        <p id="modal-meta"></p>
+        <div id="modal-badges"></div>
+        <hr>
+        <div id="modal-body"></div>
+    </div>
+</dialog>
+
+<dialog id="bit-modal" class="show-modal">
+    <div class="modal-content">
+        <button type="button" id="close-bit-modal" class="close-modal" aria-label="Close">&times;</button>
+        <h3 id="bit-modal-title"></h3>
+        <hr>
+        <p id="bit-modal-desc"></p>
+    </div>
+</dialog>
+
+
 </body>
 </html>

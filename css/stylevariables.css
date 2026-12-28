@@ -128,7 +128,6 @@ a:hover { color: var(--linkh); text-decoration:underline var(--linkhunderline) w
 
 .box {
 	background-color:var(--boxbg);
-	border:1px solid var(--mainborder);
 	margin:0 auto 15px;
 }
 
@@ -608,3 +607,14 @@ body.secret-unlocked .robotspeak {
 	color: purple; 
 }
 
+#input {
+    border: 1px solid #ccc;
+    padding: 8px;
+    min-height: 24px;
+    cursor: text;
+}
+
+/* Removes the default browser highlight box when typing */
+.inputDiv:focus {
+    outline: none;
+}
